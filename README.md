@@ -45,7 +45,6 @@ Currently studying Computer Science as an undergraduate while building, experime
 
 ### 🌱 Currently Exploring
 
-- React and Next.js
 - React Native
 - Computer Science fundamentals
 - AI agents and automation
